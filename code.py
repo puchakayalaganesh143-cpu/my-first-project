@@ -1,0 +1,1 @@
+print("cdoe of the area")
